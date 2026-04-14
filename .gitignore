@@ -1,0 +1,34 @@
+# Environment
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Data — raw CSVs can be large, always regenerable
+data/raw/*.csv
+data/processed/*.json
+
+# Keep the generator script tracked, not the output
+!scripts/generate_data.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Build
+dist/
+build/
+*.egg-info/
