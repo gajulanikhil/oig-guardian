@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pytest tests/ -v)",
+      "Bash(python -m pytest tests/ -v)",
+      "Bash(pip install:*)",
+      "Bash(python -m pip install pytest pandas numpy -q)",
+      "Bash(python -c ':*)",
+      "Bash(pip show:*)",
+      "Bash(pip list:*)",
+      "Bash(python -m pip list)",
+      "Bash(python -m pip install streamlit)",
+      "Bash(python:*)",
+      "Bash(curl -s http://localhost:8501)"
+    ]
+  }
+}
